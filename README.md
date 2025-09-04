@@ -2,7 +2,7 @@
 
 ## 👋 What I Do
 
-I build intelligent systems that solve complex business problems.
+I build intelligent tools that solve complex business problems.
 
 ## 🎯 The Story
 
@@ -23,7 +23,7 @@ Intelligent software for business tools. Not replacing human expertise—augment
 
 ## 📖 Background
 
-Started coding in 2021. Turns out learning in the modern tech era means you can build systems that solve problems in entirely new ways.
+Started coding in 2022. Turns out learning in the modern tech era means you can build systems that solve problems in entirely new ways.
 
 ## 🔍 Currently
 
@@ -33,6 +33,7 @@ Looking for opportunities to build innovative business tools and full-stack appl
 
 - **Product Engineering**
 - **Full-Stack Development**
+- **Technical writing**
 - **Business Strategy**
 - **AI/ML Applications**
 
